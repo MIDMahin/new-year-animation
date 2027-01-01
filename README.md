@@ -7,7 +7,7 @@ A live Pygame animation for the turn from 2026 to 2027. Particles, the countdown
 ## Demo
 
 
-[▶ Watch the New Year animation](animation.mp4)
+[▶ Watch the New Year animation]([animation.mp4](https://github.com/MIDMahin/new-year-animation/blob/main/animation.mp4))
 
 ## What you will see
 
